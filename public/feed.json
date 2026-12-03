@@ -1,5 +1,16 @@
 [
   {
+    "id": "notice-29491",
+    "type": "notice",
+    "title": "关于2026-2027学年第一学期全校期末统一考试的通知",
+    "tags": [
+      "通知"
+    ],
+    "source": "本科生院 · 通知公告",
+    "url": "https://jwc.ccnu.edu.cn/info/1102/29491.htm",
+    "publishedAt": "2027-01-11"
+  },
+  {
     "id": "notice-29341",
     "type": "notice",
     "title": "关于做好2026-2027学年第一学期期末课程考核安排的通知",
@@ -166,16 +177,6 @@
     "url": "https://jwc.ccnu.edu.cn/info/1103/29241.htm"
   },
   {
-    "id": "notice-29271",
-    "type": "notice",
-    "title": "关于推荐学生参加2026 年第十四届全国大学生数字媒体科技作品及创意竞赛校级遴选公示",
-    "tags": [
-      "通知"
-    ],
-    "source": "本科生院 · 通知公告",
-    "url": "https://jwc.ccnu.edu.cn/info/1102/29271.htm"
-  },
-  {
     "id": "notice-29481",
     "type": "notice",
     "title": "喜报｜我校学子在第十二届“田家炳杯”全国师范院校师范生教学技能竞赛中获佳绩",
@@ -254,6 +255,16 @@
     ],
     "source": "本科生院 · 教务快讯",
     "url": "https://jwc.ccnu.edu.cn/info/1052/28641.htm"
+  },
+  {
+    "id": "notice-29271",
+    "type": "notice",
+    "title": "关于推荐学生参加2026 年第十四届全国大学生数字媒体科技作品及创意竞赛校级遴选公示",
+    "tags": [
+      "通知"
+    ],
+    "source": "本科生院 · 通知公告",
+    "url": "https://jwc.ccnu.edu.cn/info/1102/29271.htm"
   },
   {
     "id": "notice-29381",
