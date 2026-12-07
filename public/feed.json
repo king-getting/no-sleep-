@@ -55,6 +55,17 @@
     "publishedAt": "2026-12-03"
   },
   {
+    "id": "notice-29531",
+    "type": "notice",
+    "title": "关于华中师范大学首届（2026年）大学生AIGC教学应用竞赛评审结果的公示",
+    "tags": [
+      "通知"
+    ],
+    "source": "本科生院 · 通知公告",
+    "url": "https://jwc.ccnu.edu.cn/info/1102/29531.htm",
+    "publishedAt": "2026-11-30"
+  },
+  {
     "id": "notice-29261",
     "type": "notice",
     "title": "关于开展2026级新生学籍电子注册信息自查工作的通知",
@@ -167,16 +178,6 @@
     "url": "https://jwc.ccnu.edu.cn/info/1103/29311.htm"
   },
   {
-    "id": "notice-29241",
-    "type": "notice",
-    "title": "关于做好2026-2027学年第二学期排课工作的通知",
-    "tags": [
-      "通知"
-    ],
-    "source": "本科生院 · 通知公告",
-    "url": "https://jwc.ccnu.edu.cn/info/1103/29241.htm"
-  },
-  {
     "id": "notice-29481",
     "type": "notice",
     "title": "喜报｜我校学子在第十二届“田家炳杯”全国师范院校师范生教学技能竞赛中获佳绩",
@@ -255,6 +256,16 @@
     ],
     "source": "本科生院 · 教务快讯",
     "url": "https://jwc.ccnu.edu.cn/info/1052/28641.htm"
+  },
+  {
+    "id": "notice-29241",
+    "type": "notice",
+    "title": "关于做好2026-2027学年第二学期排课工作的通知",
+    "tags": [
+      "通知"
+    ],
+    "source": "本科生院 · 通知公告",
+    "url": "https://jwc.ccnu.edu.cn/info/1103/29241.htm"
   },
   {
     "id": "notice-29271",
